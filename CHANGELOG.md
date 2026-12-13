@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-13)
 
 <section class="commits">
 
@@ -12,6 +12,19 @@
 
 <details>
 
+-   [`08ac0aa`](https://github.com/stdlib-js/stdlib/commit/08ac0aa85c564964d734d9e62badf42308d9fe5f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/variance` [(#17068)](https://github.com/stdlib-js/stdlib/pull/17068) _(by Razeen Shaheed)_
+-   [`2fad3a7`](https://github.com/stdlib-js/stdlib/commit/2fad3a7122410057e4509b75713befec88382834) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/stdev` [(#17067)](https://github.com/stdlib-js/stdlib/pull/17067) _(by Razeen Shaheed)_
+-   [`08362a2`](https://github.com/stdlib-js/stdlib/commit/08362a29ddcb63159943f6bae6dff6fa046ea04f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/skewness` [(#17066)](https://github.com/stdlib-js/stdlib/pull/17066) _(by Razeen Shaheed)_
+-   [`80ad7f4`](https://github.com/stdlib-js/stdlib/commit/80ad7f42348063b00382ebe0557d2c95584116bf) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/pmf` [(#17065)](https://github.com/stdlib-js/stdlib/pull/17065) _(by Razeen Shaheed)_
+-   [`92ba0c7`](https://github.com/stdlib-js/stdlib/commit/92ba0c7916b8c574a89ba409dec524df7b5110fb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/cdf` [(#16983)](https://github.com/stdlib-js/stdlib/pull/16983) _(by Razeen Shaheed)_
+-   [`634e88c`](https://github.com/stdlib-js/stdlib/commit/634e88cee3713c70ee002e9b9f261182149a727d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/entropy` [(#16984)](https://github.com/stdlib-js/stdlib/pull/16984) _(by Razeen Shaheed)_
+-   [`e9f5478`](https://github.com/stdlib-js/stdlib/commit/e9f5478602c7cfd211b79276e15ec5bdeecb4b57) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/kurtosis` [(#16985)](https://github.com/stdlib-js/stdlib/pull/16985) _(by Razeen Shaheed)_
+-   [`38b5372`](https://github.com/stdlib-js/stdlib/commit/38b5372b39518dc17cbe5e5ddc65441f1433123f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/logcdf` [(#16986)](https://github.com/stdlib-js/stdlib/pull/16986) _(by Razeen Shaheed)_
+-   [`8e8a7c1`](https://github.com/stdlib-js/stdlib/commit/8e8a7c1ae851f3c3cb9039eee90a4181958d8255) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/mean` [(#16988)](https://github.com/stdlib-js/stdlib/pull/16988) _(by Razeen Shaheed)_
+-   [`3a5ab37`](https://github.com/stdlib-js/stdlib/commit/3a5ab37a2e21ef8defd1d88f98deab3f97c885f9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/median` [(#16989)](https://github.com/stdlib-js/stdlib/pull/16989) _(by Razeen Shaheed)_
+-   [`d8c0c70`](https://github.com/stdlib-js/stdlib/commit/d8c0c700ce2c19feb30e01b4abb97cac4afef581) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/mgf` [(#16990)](https://github.com/stdlib-js/stdlib/pull/16990) _(by Razeen Shaheed)_
+-   [`f93062a`](https://github.com/stdlib-js/stdlib/commit/f93062af43df03d172adec7f31c507038cfbe96f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/logpmf` [(#16987)](https://github.com/stdlib-js/stdlib/pull/16987) _(by Razeen Shaheed)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`055562b`](https://github.com/stdlib-js/stdlib/commit/055562b5fb477ff9a3349a4f9d4db95c662d15d6) - **test:** migrate `stats/base/dists/discrete-uniform/logpmf` to ULP-based assertions [(#15883)](https://github.com/stdlib-js/stdlib/pull/15883) _(by Athan Reines)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
 -   [`05da8d1`](https://github.com/stdlib-js/stdlib/commit/05da8d1cb59a2e611f0e4467667f4ce23130d223) - **test:** migrate `stats/base/dists/discrete-uniform/quantile` to ULP-based assertions [(#15926)](https://github.com/stdlib-js/stdlib/pull/15926) _(by Athan Reines)_
@@ -53,11 +66,12 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Om-A-osc
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Vishal Gaikwad
 
 </section>
